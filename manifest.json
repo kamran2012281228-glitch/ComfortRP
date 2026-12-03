@@ -1,0 +1,299 @@
+{
+ "version": "1",
+ "files": [
+  {
+   "name": "elegy.dff",
+   "path": "files/elegy.dff",
+   "size": 10995712,
+   "sha256": "8843004b7432508f2f8e086d2816cd03c85a1583b08be2693c617fc878393058"
+  },
+  {
+   "name": "elegy.txd",
+   "path": "files/elegy.txd",
+   "size": 4600616,
+   "sha256": "2d0aa50bc62740e084dba5f4d1b521af7c44e96a725e544bed9ba44ae2db167a"
+  },
+  {
+   "name": "elegy1.txd",
+   "path": "files/elegy1.txd",
+   "size": 524456,
+   "sha256": "28a06b8b6861d614a0d64fc1e6cf174ff7ffeea230e166070b33e7e38c50a8e3"
+  },
+  {
+   "name": "elegy2.txd",
+   "path": "files/elegy2.txd",
+   "size": 524456,
+   "sha256": "af14d35e3aaf5878e366b891d823f0ca5c496896ee7538bf1a02db3aa68d5139"
+  },
+  {
+   "name": "elegy3.txd",
+   "path": "files/elegy3.txd",
+   "size": 524456,
+   "sha256": "2636de755fb46bf0d7076da14310359d63cf40aa74eacf1f5c852607ba56a834"
+  },
+  {
+   "name": "exh_a_l.dff",
+   "path": "files/exh_a_l.dff",
+   "size": 14336,
+   "sha256": "2582fe53c369042a5ca778664af54c861cb8c45eb44048ed66b8cc1fd511bf21"
+  },
+  {
+   "name": "exh_c_l.dff",
+   "path": "files/exh_c_l.dff",
+   "size": 61440,
+   "sha256": "157e0f92d1aa9ec2a71a4f79efd35b796299e949f9d6db621cef8a4dfccf386b"
+  },
+  {
+   "name": "fbmp_a_l.dff",
+   "path": "files/fbmp_a_l.dff",
+   "size": 1435648,
+   "sha256": "e3a78b1bca6edd9ceb749a21bada52804ff920eec53d33c9dfddbcd15ebb7128"
+  },
+  {
+   "name": "fbmp_c_l.dff",
+   "path": "files/fbmp_c_l.dff",
+   "size": 477184,
+   "sha256": "ace820143582a0d04a8e0f2c3d11b6cb40f6e685eef9cbc376b3a76b2dbeed7b"
+  },
+  {
+   "name": "rbmp_a_l.dff",
+   "path": "files/rbmp_a_l.dff",
+   "size": 393216,
+   "sha256": "ba27e330f810adb87d3c3d0b0e985f1974102bea08b000c395131dc4d2269d4d"
+  },
+  {
+   "name": "rbmp_c_l.dff",
+   "path": "files/rbmp_c_l.dff",
+   "size": 331776,
+   "sha256": "ef8d06c6649bc4f5ca8198ce8b890876b3815e077f744068837aa192a24f65a4"
+  },
+  {
+   "name": "rf_a_l.dff",
+   "path": "files/rf_a_l.dff",
+   "size": 47104,
+   "sha256": "376cb587972f556ca20d54b970f168c21265d6a578ec9c80a5121d5bc39a7672"
+  },
+  {
+   "name": "rf_c_l.dff",
+   "path": "files/rf_c_l.dff",
+   "size": 53248,
+   "sha256": "17d2cb10d5964af8d5eeb577d229b920de4bbf8a69f62f8fb0aef7ee3bf33a53"
+  },
+  {
+   "name": "spl_a_l_b.dff",
+   "path": "files/spl_a_l_b.dff",
+   "size": 436224,
+   "sha256": "17c19e543e71c7f9e12431badf3a7d5327e1cc25370d66f0e51673d33772d940"
+  },
+  {
+   "name": "spl_c_l_b.dff",
+   "path": "files/spl_c_l_b.dff",
+   "size": 372736,
+   "sha256": "b181e1ff8e01f6b101a555ea1c1c12ed00cd3cd5f1a4b60a9d185420479e05b6"
+  },
+  {
+   "name": "wg_l_a_l.dff",
+   "path": "files/wg_l_a_l.dff",
+   "size": 40960,
+   "sha256": "db4fa0cc12d44867901cb99ef835a37387d399190f774de914b8ff09180d9ba9"
+  },
+  {
+   "name": "wg_l_c_l.dff",
+   "path": "files/wg_l_c_l.dff",
+   "size": 270336,
+   "sha256": "8dab13f9661a165e43f7636d35232160d3de66c6bb9652e20ad1be54db069cef"
+  },
+  {
+   "name": "wg_r_a_l.dff",
+   "path": "files/wg_r_a_l.dff",
+   "size": 40960,
+   "sha256": "550998a2bbfb4262eb6a2eec8f6a71f0dbfacc570786c18a8625aa86221e2252"
+  },
+  {
+   "name": "wg_r_c_l.dff",
+   "path": "files/wg_r_c_l.dff",
+   "size": 270336,
+   "sha256": "60fc09f0eabfd5aac653c72ef0256327f0aaf0b3f040bef8c8add84bda8ff9ee"
+  },
+  {
+   "name": "nebula.dff",
+   "path": "files/nebula.dff",
+   "size": 13711360,
+   "sha256": "3139deff2fffc8c4964edab9ad3f8555bed63cd7f24cacbb5078a49aa08054c4"
+  },
+  {
+   "name": "nebula.txd",
+   "path": "files/nebula.txd",
+   "size": 6634536,
+   "sha256": "25f1bfc49442c20426443edd885cf55bb6da98264dae9cf370609e4da11ed7c8"
+  },
+  {
+   "name": "vincent.dff",
+   "path": "files/vincent.dff",
+   "size": 30164992,
+   "sha256": "a197425e538b901fe5ce845d337ce64939fe83519bae47a0ac5d615484b26abb"
+  },
+  {
+   "name": "vincent.txd",
+   "path": "files/vincent.txd",
+   "size": 10939384,
+   "sha256": "60d7262ff1d6bee7d7af8b238b9bc9b7cbf014a67b26181974421acbe1427f60"
+  },
+  {
+   "name": "exh_a_s.dff",
+   "path": "files/exh_a_s.dff",
+   "size": 16384,
+   "sha256": "c501c207fb6a26bbd931dd1fbafcf730a08b27f996d0a7d143c1feb98b3d078b"
+  },
+  {
+   "name": "exh_c_s.dff",
+   "path": "files/exh_c_s.dff",
+   "size": 55296,
+   "sha256": "0b77e9bfe97423b48a714ec29d14289862128b8e32d9839dcee9a54045c3a655"
+  },
+  {
+   "name": "fbmp_a_s.dff",
+   "path": "files/fbmp_a_s.dff",
+   "size": 358400,
+   "sha256": "a61f2e52c1915086c0f6065eb04f4effb712e4816060a63187c246c3fefd7650"
+  },
+  {
+   "name": "fbmp_c_s.dff",
+   "path": "files/fbmp_c_s.dff",
+   "size": 274432,
+   "sha256": "6b8f0cf31f54b626ed27bdb75409c800d7672bd421909e6012cda7127b070b55"
+  },
+  {
+   "name": "rbmp_a_s.dff",
+   "path": "files/rbmp_a_s.dff",
+   "size": 262144,
+   "sha256": "c3b2490f3628c9a85dfd14f009de6dc748ddd0e2c5b9c42b1269f29fc3a66954"
+  },
+  {
+   "name": "rbmp_c_s.dff",
+   "path": "files/rbmp_c_s.dff",
+   "size": 233472,
+   "sha256": "787ac814a93f416ab8a8b1e76d3729eafe5c72ba3193a8777987faf7d533e902"
+  },
+  {
+   "name": "rf_a_s.dff",
+   "path": "files/rf_a_s.dff",
+   "size": 843776,
+   "sha256": "92659037e143dd907bceb31055c871c5241856b33aeb923e70533d5b79e307d9"
+  },
+  {
+   "name": "rf_c_s.dff",
+   "path": "files/rf_c_s.dff",
+   "size": 991232,
+   "sha256": "deb708987d307380a4081dc66423b8f062039abd12a791f6c3d2a08be87438ca"
+  },
+  {
+   "name": "spl_a_s_b.dff",
+   "path": "files/spl_a_s_b.dff",
+   "size": 71680,
+   "sha256": "c533c227b944407448ad74f67364a7cfde1e95bb198e133eb0fe520760861669"
+  },
+  {
+   "name": "spl_c_s_b.dff",
+   "path": "files/spl_c_s_b.dff",
+   "size": 75776,
+   "sha256": "f3bae833e8ff4bd99d36f32274e304da9c332b73cafe39d2ad7f5f0e7668390a"
+  },
+  {
+   "name": "sultan.dff",
+   "path": "files/sultan.dff",
+   "size": 4720640,
+   "sha256": "77d242fe0ebf66c8d16ec8b6369158b182e521a1ec3380d47794bb7d8fd930de"
+  },
+  {
+   "name": "sultan.txd",
+   "path": "files/sultan.txd",
+   "size": 3050952,
+   "sha256": "7c445ce57483a6069ceaba3a62057ae1e307f97ae012dd667ca62f88735495f3"
+  },
+  {
+   "name": "sultan1.txd",
+   "path": "files/sultan1.txd",
+   "size": 524456,
+   "sha256": "ea8ea6e8f4a9fb012ce870bb10ab37d883c422c4dc0b6ecfddad18842ea2ea2d"
+  },
+  {
+   "name": "sultan2.txd",
+   "path": "files/sultan2.txd",
+   "size": 524456,
+   "sha256": "df5f242fa24f51dae92a02bd0a0f5b2865a4e1fe69cd8dc8369b948aa7c4e8d5"
+  },
+  {
+   "name": "sultan3.txd",
+   "path": "files/sultan3.txd",
+   "size": 2097320,
+   "sha256": "a45611c410f015bfd8735e807d8f53d1b0f08f224a067b06bd309595cd260c5a"
+  },
+  {
+   "name": "sultan4.txd",
+   "path": "files/sultan4.txd",
+   "size": 524456,
+   "sha256": "e7c33e655ca0dc6595c0977a10f85e77418cdceb80013e41567bd9e5f0f0b66f"
+  },
+  {
+   "name": "wg_l_a_s.dff",
+   "path": "files/wg_l_a_s.dff",
+   "size": 26624,
+   "sha256": "6dfd71a394edf49f5048372cd66f3e0bad40a34902ffa69e86e6405cd2dc4d02"
+  },
+  {
+   "name": "wg_l_c_s.dff",
+   "path": "files/wg_l_c_s.dff",
+   "size": 26624,
+   "sha256": "2a87d8bf63a222c687451023bd7c6d2aedbcf9838426cce26806b905687f2480"
+  },
+  {
+   "name": "wg_r_a_s.dff",
+   "path": "files/wg_r_a_s.dff",
+   "size": 26624,
+   "sha256": "a8a36934a5e9d7fd1ae11a29d12d55fa9d84a12b4a4905653ef6fc2455c14384"
+  },
+  {
+   "name": "wg_r_c_s.dff",
+   "path": "files/wg_r_c_s.dff",
+   "size": 26624,
+   "sha256": "e92ef600e8b14375b319a29b372a1db9abc1a07ce2051f04bda26c6117ba5508"
+  },
+  {
+   "name": "hotring.dff",
+   "path": "files/hotring.dff",
+   "size": 2162688,
+   "sha256": "4149649dd72d2229f6c05b86c96eb6dd66d7c9b30b8f7ba9e570ec9cd972f97e"
+  },
+  {
+   "name": "hotring.txd",
+   "path": "files/hotring.txd",
+   "size": 8844720,
+   "sha256": "638cdaf1ead83b43a5bc9cecbd20c709f71a48efc12cec4cec51c5210624f3c9"
+  },
+  {
+   "name": "huntley.dff",
+   "path": "files/huntley.dff",
+   "size": 7570127,
+   "sha256": "f523e16b765e28963dc143e827217211cddf3d1d2abea2d5a3088ffa9953074c"
+  },
+  {
+   "name": "huntley.txd",
+   "path": "files/huntley.txd",
+   "size": 1358824,
+   "sha256": "70e33d0b0a35700c6873e4c6890fd6dd0c1f058ee83b63260971d3800202061b"
+  },
+  {
+   "name": "bf400.dff",
+   "path": "files/bf400.dff",
+   "size": 1787904,
+   "sha256": "4403c1d1f142c8b52b69c80637ebb91ed3b4defc3745c3797aa9729eed4c6c76"
+  },
+  {
+   "name": "bf400.txd",
+   "path": "files/bf400.txd",
+   "size": 10355880,
+   "sha256": "f8fe8483c17132573c732db3cc9ff83025902dd2d83295bc497c696c773c5115"
+  }
+ ]
+}

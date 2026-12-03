@@ -1,6 +1,24 @@
 {
- "version": "1",
+ "version": "2",
  "files": [
+  {
+   "name": "elegant.dff",
+   "path": "files/elegant.dff",
+   "size": 3559858,
+   "sha256": "5f529ba693c7d585035f5e132fd269bea7ac808fd391ce11d1b891f79b3e485b"
+  },
+  {
+   "name": "elegant.txd",
+   "path": "files/elegant.txd",
+   "size": 2891976,
+   "sha256": "895a8ad632f2ad9e88ab8ded0d0eb2887a1c8f61adc66bced6ec5d7776a5e86b"
+  },
+  {
+   "name": "elegant1.txd",
+   "path": "files/elegant1.txd",
+   "size": 524456,
+   "sha256": "15a57aaa01c3139b9e2ce83e13687a584d06b4aafa139101add7ea710892a9e3"
+  },
   {
    "name": "elegy.dff",
    "path": "files/elegy.dff",
@@ -140,6 +158,18 @@
    "sha256": "60d7262ff1d6bee7d7af8b238b9bc9b7cbf014a67b26181974421acbe1427f60"
   },
   {
+   "name": "fortune.dff",
+   "path": "files/fortune.dff",
+   "size": 3131289,
+   "sha256": "57ab0672bf1e306331ba5777d3559211bb0e48ef82ea2c3208963d95ea166a75"
+  },
+  {
+   "name": "fortune.txd",
+   "path": "files/fortune.txd",
+   "size": 5282344,
+   "sha256": "df7f36ac1a042d7db8586d6ec03ca901b1a7239615884b8c5aff0f1a0f2839e1"
+  },
+  {
    "name": "exh_a_s.dff",
    "path": "files/exh_a_s.dff",
    "size": 16384,
@@ -270,6 +300,42 @@
    "path": "files/hotring.txd",
    "size": 8844720,
    "sha256": "638cdaf1ead83b43a5bc9cecbd20c709f71a48efc12cec4cec51c5210624f3c9"
+  },
+  {
+   "name": "turismo.dff",
+   "path": "files/turismo.dff",
+   "size": 4818944,
+   "sha256": "ed059734573992518a67f8ea1b359bf0e241cf8d34514917422c7ac52bad850a"
+  },
+  {
+   "name": "turismo.txd",
+   "path": "files/turismo.txd",
+   "size": 961320,
+   "sha256": "ced54226e2a7fb945d37ac2319756de3b3d5abd918b3558450757cd18cfba870"
+  },
+  {
+   "name": "turismo1.txd",
+   "path": "files/turismo1.txd",
+   "size": 2097320,
+   "sha256": "9ba01418939f8fe33dd13aab039a310c4d83dc96755ca4b9549889c6099d2c82"
+  },
+  {
+   "name": "turismo2.txd",
+   "path": "files/turismo2.txd",
+   "size": 2097320,
+   "sha256": "8d10296c29e6d2a3e8d0d4f36828e8f63c13ffff4f7efbe3d86b612c502989d4"
+  },
+  {
+   "name": "turismo3.txd",
+   "path": "files/turismo3.txd",
+   "size": 2097320,
+   "sha256": "316d66609cc9b9d0110c9c0e05c8580cb6e24b07f2cec4814d24ecce45ba15b9"
+  },
+  {
+   "name": "turismo4.txd",
+   "path": "files/turismo4.txd",
+   "size": 2097320,
+   "sha256": "d1629da7f37618c036fefb6231505c74380ff1b120d75d9e194b544fbf7e60dc"
   },
   {
    "name": "huntley.dff",

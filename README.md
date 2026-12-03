@@ -7,8 +7,11 @@
 
 | ID | Заменяется | Машина |
 |---|---|---|
+| 451 | Turismo | McLaren MP4-12C |
 | 494 | Hotring Racer | Chevrolet SS NASCAR |
+| 507 | Elegant | Mercedes CLS63 AMG |
 | 516 | Nebula | BMW 320d F30 |
+| 526 | Fortune | Ford Mustang GT-R Concept |
 | 540 | Vincent | Mercedes CLS350 |
 | 560 | Sultan | BMW M3 E36 |
 | 562 | Elegy | Porsche 911 Turbo |

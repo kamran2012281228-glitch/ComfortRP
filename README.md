@@ -13,15 +13,20 @@
 | 404 | Perennial | Changan UNI-T |
 | 405 | Sentinel | BMW M5 F90 |
 | 410 | Manana | Kia Picanto GT-Line |
+| 411 | Infernus | BMW i8 |
+| 415 | Cheetah | Audi A9 Concept |
 | 416 | Ambulance | GMC Savana |
 | 418 | Moonbeam | LiXiang Li9 |
+| 421 | Washington | Rolls-Royce Cullinan Mansory |
 | 426 | Premier | Changan UNI-V |
 | 429 | Banshee | Tesla Roadster 2020 |
+| 436 | Previon | Hyundai Kona Electric |
 | 445 | Admiral | BYD Seal 06 GT |
 | 451 | Turismo | McLaren MP4-12C |
 | 458 | Solair | Xiaomi YU7 |
 | 470 | Patriot | Zeekr 9X Mansory |
 | 477 | ZR-350 | Mazda RX-7 |
+| 480 | Comet | Chevrolet Corvette 6x6 |
 | 489 | Rancher | Skoda Karoq |
 | 494 | Hotring Racer | Chevrolet SS NASCAR |
 | 495 | Sandking | BMW G07 6x6 |
@@ -46,6 +51,7 @@
 | 596 | Police LS | Audi Q7 Police |
 | 597 | Police SF | Haval F7 DPS |
 | 598 | Police LV | Tesla Model S LAPD |
+| 599 | Police Ranger | Chevrolet Tahoe K-9 |
 | 602 | Alpha | Rolls-Royce Wraith |
 
 Добавить машины: положить `.dff/.txd` в папку, выполнить

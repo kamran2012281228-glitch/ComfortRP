@@ -1,5 +1,5 @@
 {
- "version": "5",
+ "version": "6",
  "files": [
   {
    "name": "elegant.dff",
@@ -42,6 +42,18 @@
    "path": "files/ambulan.txd",
    "size": 9025372,
    "sha256": "0bc013a33344e282f71027900516ac787001f3f4181c0b6e6e4b3c29d13541f0"
+  },
+  {
+   "name": "previon.dff",
+   "path": "files/previon.dff",
+   "size": 11978264,
+   "sha256": "7b1505c00dc20a5b7841a24a58fc41505c3bb19cd5db79b05e18c5ce4e064e0a"
+  },
+  {
+   "name": "previon.txd",
+   "path": "files/previon.txd",
+   "size": 2781908,
+   "sha256": "d37949c24affb865025b8edd59b9f9a8654a2951225ebce8a78969bbec502dd9"
   },
   {
    "name": "yosemite.dff",
@@ -314,6 +326,18 @@
    "sha256": "069cd3932a2faab30c2e1cb4cd25e7e85d75d1a52a27df1fa26d2b8f457148bd"
   },
   {
+   "name": "copcarru.dff",
+   "path": "files/copcarru.dff",
+   "size": 1174736,
+   "sha256": "3eca83256fa91c69360162059c24f0ea8ce29cfebb441e86403245a78ccf753b"
+  },
+  {
+   "name": "copcarru.txd",
+   "path": "files/copcarru.txd",
+   "size": 3484160,
+   "sha256": "fc27cc1f0a7c7a003d853e1e1166e2b788134ff9ad0f477bf1e58a19b86f0fb4"
+  },
+  {
    "name": "manana.dff",
    "path": "files/manana.dff",
    "size": 23986309,
@@ -450,6 +474,18 @@
    "path": "files/uranus1.txd",
    "size": 524444,
    "sha256": "febfe7bbc3236dcd46ad4fba9b826610a3350a3d0050e5e6d1dd4920746e4efa"
+  },
+  {
+   "name": "comet.dff",
+   "path": "files/comet.dff",
+   "size": 17213421,
+   "sha256": "2ceceff5695cff8245b51f58e0649568736823632ff83b3880af3969e9c3654b"
+  },
+  {
+   "name": "comet.txd",
+   "path": "files/comet.txd",
+   "size": 2872360,
+   "sha256": "5d8bb3a32194975a55d5eb17b088cf4a9047e3618ecd5ac069c06c0ae3887a6a"
   },
   {
    "name": "rnchlure.dff",
@@ -596,6 +632,18 @@
    "sha256": "e92ef600e8b14375b319a29b372a1db9abc1a07ce2051f04bda26c6117ba5508"
   },
   {
+   "name": "infernus.dff",
+   "path": "files/infernus.dff",
+   "size": 10502144,
+   "sha256": "10426fe8d0ed89676669b83770d7d0f3252d1a273ed703dc1be1e3fa066143f8"
+  },
+  {
+   "name": "infernus.txd",
+   "path": "files/infernus.txd",
+   "size": 2190960,
+   "sha256": "fe02e569b0c7420baa5ae4ccaf07c71fff9c787772d2c9079429312678c69a95"
+  },
+  {
    "name": "bravura.dff",
    "path": "files/bravura.dff",
    "size": 7919623,
@@ -618,6 +666,18 @@
    "path": "files/zr350.txd",
    "size": 1095464,
    "sha256": "643da7346aa8f56836426a558e899d0f1c2116fc1ce5a50eecd7b3d1beb37c0f"
+  },
+  {
+   "name": "cheetah.dff",
+   "path": "files/cheetah.dff",
+   "size": 3158016,
+   "sha256": "ffbcee361aab7a1f8cb210dfb0e68180459809715c95d4430d942498d6f4793c"
+  },
+  {
+   "name": "cheetah.txd",
+   "path": "files/cheetah.txd",
+   "size": 658864,
+   "sha256": "7b127dbbe4e39fcf9f88629cd72747bd914ac3834993808ccf7a83d6e0a96764"
   },
   {
    "name": "hotring.dff",
@@ -714,6 +774,18 @@
    "path": "files/clover.txd",
    "size": 4837376,
    "sha256": "df07824c4248c0df76bd2420fcba8802845c653005d403f48b3fe493438e2666"
+  },
+  {
+   "name": "washing.dff",
+   "path": "files/washing.dff",
+   "size": 9814016,
+   "sha256": "9f79a0ec9db838fce135ca22f58471ef16d8ed75f8612ded9586179b21a7080c"
+  },
+  {
+   "name": "washing.txd",
+   "path": "files/washing.txd",
+   "size": 1314816,
+   "sha256": "249c972a5c1cdea58e8033feab5baa2da5f3e8e2e3c488214a16d0ce5de4ede6"
   },
   {
    "name": "merit.dff",

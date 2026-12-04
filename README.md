@@ -16,6 +16,7 @@
 | 416 | Ambulance | GMC Savana |
 | 418 | Moonbeam | LiXiang Li9 |
 | 426 | Premier | Changan UNI-V |
+| 429 | Banshee | Tesla Roadster 2020 |
 | 445 | Admiral | BYD Seal 06 GT |
 | 451 | Turismo | McLaren MP4-12C |
 | 458 | Solair | Xiaomi YU7 |
@@ -44,6 +45,7 @@
 | 589 | Club | BYD Dolphin Mini |
 | 596 | Police LS | Audi Q7 Police |
 | 597 | Police SF | Haval F7 DPS |
+| 598 | Police LV | Tesla Model S LAPD |
 | 602 | Alpha | Rolls-Royce Wraith |
 
 Добавить машины: положить `.dff/.txd` в папку, выполнить

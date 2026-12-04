@@ -1,5 +1,5 @@
 {
- "version": "4",
+ "version": "5",
  "files": [
   {
    "name": "elegant.dff",
@@ -242,6 +242,18 @@
    "sha256": "055425384321107428669abb49eb276a9e84c7fe99c5a93f45c3833897c86e7b"
   },
   {
+   "name": "copcarvg.dff",
+   "path": "files/copcarvg.dff",
+   "size": 800456,
+   "sha256": "475682bcd2e384ce4d0c72cc69a8c85869c7b2c437c9beff38c8ee9d4e64994a"
+  },
+  {
+   "name": "copcarvg.txd",
+   "path": "files/copcarvg.txd",
+   "size": 22987628,
+   "sha256": "4554256c0fc87dc7f65db5c8cc166467467134855817b4c867ee245d3de581bc"
+  },
+  {
    "name": "alpha.dff",
    "path": "files/alpha.dff",
    "size": 10289157,
@@ -312,6 +324,18 @@
    "path": "files/manana.txd",
    "size": 2055880,
    "sha256": "329246272f95fa93b53542b6e879062dbdd7a297a7172e0068c1e1674e1523a7"
+  },
+  {
+   "name": "banshee.dff",
+   "path": "files/banshee.dff",
+   "size": 6758400,
+   "sha256": "0b31808a514d24ccb74e62a65868e3a3dbc841dd2c24b9fd9790bfe296797a64"
+  },
+  {
+   "name": "banshee.txd",
+   "path": "files/banshee.txd",
+   "size": 3221124,
+   "sha256": "29d416c949c06254326ba39821bdce3bc43925017157aa6648ab184274889e14"
   },
   {
    "name": "nebula.dff",

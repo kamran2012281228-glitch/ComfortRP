@@ -1,5 +1,5 @@
 {
- "version": "2",
+ "version": "3",
  "files": [
   {
    "name": "elegant.dff",
@@ -18,6 +18,18 @@
    "path": "files/elegant1.txd",
    "size": 524456,
    "sha256": "15a57aaa01c3139b9e2ce83e13687a584d06b4aafa139101add7ea710892a9e3"
+  },
+  {
+   "name": "sandking.dff",
+   "path": "files/sandking.dff",
+   "size": 18813086,
+   "sha256": "460c8c19d74c4cc78624d20147dc56f2c48f23fa435d45a12bddb34418195ce2"
+  },
+  {
+   "name": "sandking.txd",
+   "path": "files/sandking.txd",
+   "size": 5657104,
+   "sha256": "8206807bf2dd7db5261f461eb826c9c96db092c4744589d17dd6505bd2ccd69a"
   },
   {
    "name": "elegy.dff",
@@ -134,6 +146,66 @@
    "sha256": "60fc09f0eabfd5aac653c72ef0256327f0aaf0b3f040bef8c8add84bda8ff9ee"
   },
   {
+   "name": "bullet.dff",
+   "path": "files/bullet.dff",
+   "size": 2859008,
+   "sha256": "14df43f4fc6a5681a427f095479350fb760f457da17f347b41c32e2da328b67c"
+  },
+  {
+   "name": "bullet.txd",
+   "path": "files/bullet.txd",
+   "size": 4763816,
+   "sha256": "cfc3dd02c23dc3216dc4f767cc8a2e8cea3eb6d167550a9d81fda8bdcf937ab8"
+  },
+  {
+   "name": "buffalo.dff",
+   "path": "files/buffalo.dff",
+   "size": 7367936,
+   "sha256": "aeb643156029ffe53b8a596599128dea8b1efcd3970f49c491ec6d026a28578d"
+  },
+  {
+   "name": "buffalo.txd",
+   "path": "files/buffalo.txd",
+   "size": 1812152,
+   "sha256": "7edb3ba1d89dbc1bf323a8868c1ce9f5e1d043a07870c905c9ea2ecaa5f77560"
+  },
+  {
+   "name": "alpha.dff",
+   "path": "files/alpha.dff",
+   "size": 10289157,
+   "sha256": "964c5feebf08e676a4819d85b053ee49da563c89be174d9aaf5902da2447c0c4"
+  },
+  {
+   "name": "alpha.txd",
+   "path": "files/alpha.txd",
+   "size": 4618927,
+   "sha256": "8c50058b7c89c4f595220e433db01755b820a330b90dc627ee9d0a9f55820721"
+  },
+  {
+   "name": "copcarla.dff",
+   "path": "files/copcarla.dff",
+   "size": 1310720,
+   "sha256": "a6593d9e83c5bbe5fbe32fdff9249b288fdb7541b9e527680429a243bb5dddfe"
+  },
+  {
+   "name": "copcarla.txd",
+   "path": "files/copcarla.txd",
+   "size": 1101352,
+   "sha256": "09073f40d5cd5998af46480de31ef146ea6fcb808b0ac1ea4ae8df6100f08395"
+  },
+  {
+   "name": "landstal.dff",
+   "path": "files/landstal.dff",
+   "size": 19943424,
+   "sha256": "f17c7c7b38d3588ff50f45ea7b4ba03348cf3d7ec00e39c1e0cc5449a423f1cf"
+  },
+  {
+   "name": "landstal.txd",
+   "path": "files/landstal.txd",
+   "size": 8414512,
+   "sha256": "069cd3932a2faab30c2e1cb4cd25e7e85d75d1a52a27df1fa26d2b8f457148bd"
+  },
+  {
    "name": "nebula.dff",
    "path": "files/nebula.dff",
    "size": 13711360,
@@ -146,6 +218,42 @@
    "sha256": "25f1bfc49442c20426443edd885cf55bb6da98264dae9cf370609e4da11ed7c8"
   },
   {
+   "name": "rancher.dff",
+   "path": "files/rancher.dff",
+   "size": 11083781,
+   "sha256": "0faca4153e00a5e878ef3ef650baaefaf70b8324843bc251ad9ee79c33e1c132"
+  },
+  {
+   "name": "rancher.txd",
+   "path": "files/rancher.txd",
+   "size": 5520317,
+   "sha256": "68691e87998e4069c045b37dcfc4d72f1883c63d2ca59cf953bf0932aca56991"
+  },
+  {
+   "name": "sentinel.dff",
+   "path": "files/sentinel.dff",
+   "size": 10060024,
+   "sha256": "007a51038baccedb80d5e0030b8d2c61e19c26480adfbd27a7e3a131a99f1bd2"
+  },
+  {
+   "name": "sentinel.txd",
+   "path": "files/sentinel.txd",
+   "size": 1728555,
+   "sha256": "c80c674cee3586bc03cf0c330e386d3b0428a245e7a3fd02edb2f54354e1b664"
+  },
+  {
+   "name": "patriot.dff",
+   "path": "files/patriot.dff",
+   "size": 9398272,
+   "sha256": "2da7a86d5db77b3b0b77e9128d09bdaebc1952b755b9bfb4d6dec11c00fe9f93"
+  },
+  {
+   "name": "patriot.txd",
+   "path": "files/patriot.txd",
+   "size": 4983760,
+   "sha256": "01fc391f32f70e1fd125ab96a303ea365a215f81e18b78c570900b7aeafbc639"
+  },
+  {
    "name": "vincent.dff",
    "path": "files/vincent.dff",
    "size": 30164992,
@@ -156,6 +264,36 @@
    "path": "files/vincent.txd",
    "size": 10939384,
    "sha256": "60d7262ff1d6bee7d7af8b238b9bc9b7cbf014a67b26181974421acbe1427f60"
+  },
+  {
+   "name": "club.dff",
+   "path": "files/club.dff",
+   "size": 5552128,
+   "sha256": "1e3587d736ba4a4ebd3395b614914350588f763fcae58c9190f4c22d8c543c85"
+  },
+  {
+   "name": "club.txd",
+   "path": "files/club.txd",
+   "size": 98728,
+   "sha256": "c7ef051f26fcbd59665989b65a89d6e0beeb285bed0a552990db0f3d57dbaa16"
+  },
+  {
+   "name": "uranus.dff",
+   "path": "files/uranus.dff",
+   "size": 2752512,
+   "sha256": "8de6d3b2846c2239fd049d35fa3002664066e26742962bbaf9465ede5bddcc3f"
+  },
+  {
+   "name": "uranus.txd",
+   "path": "files/uranus.txd",
+   "size": 1323008,
+   "sha256": "b18ddb0aa74c5c8a430ee33348e3005849de5505932d88d54b65db26502b7df0"
+  },
+  {
+   "name": "uranus1.txd",
+   "path": "files/uranus1.txd",
+   "size": 524444,
+   "sha256": "febfe7bbc3236dcd46ad4fba9b826610a3350a3d0050e5e6d1dd4920746e4efa"
   },
   {
    "name": "fortune.dff",
@@ -288,6 +426,30 @@
    "path": "files/wg_r_c_s.dff",
    "size": 26624,
    "sha256": "e92ef600e8b14375b319a29b372a1db9abc1a07ce2051f04bda26c6117ba5508"
+  },
+  {
+   "name": "bravura.dff",
+   "path": "files/bravura.dff",
+   "size": 7919623,
+   "sha256": "a339c6486c00acd974e7984bd1e94ac87c7706fc3f4901a225642e93d2952ca0"
+  },
+  {
+   "name": "bravura.txd",
+   "path": "files/bravura.txd",
+   "size": 20870222,
+   "sha256": "14ccd6fb486cbcadeec51da22986318a1e2736045012156fd4196693f148f7b8"
+  },
+  {
+   "name": "zr350.dff",
+   "path": "files/zr350.dff",
+   "size": 2109440,
+   "sha256": "4c599fc36ffc4b3ae01fd9ed11b60f21e2420e8de4bd18513add518a5314e143"
+  },
+  {
+   "name": "zr350.txd",
+   "path": "files/zr350.txd",
+   "size": 1095464,
+   "sha256": "643da7346aa8f56836426a558e899d0f1c2116fc1ce5a50eecd7b3d1beb37c0f"
   },
   {
    "name": "hotring.dff",

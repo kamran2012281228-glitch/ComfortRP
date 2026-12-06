@@ -1,5 +1,5 @@
 {
- "version": "7",
+ "version": "8",
  "files": [
   {
    "name": "elegant.dff",
@@ -437,7 +437,7 @@
    "name": "club.dff",
    "path": "files/club.dff",
    "size": 5552128,
-   "sha256": "1e3587d736ba4a4ebd3395b614914350588f763fcae58c9190f4c22d8c543c85"
+   "sha256": "eee4910552300d10d333c77516de17d18ebe44c8982940068411aa251bd77d12"
   },
   {
    "name": "club.txd",

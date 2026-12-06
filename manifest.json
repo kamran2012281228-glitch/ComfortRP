@@ -1,5 +1,5 @@
 {
- "version": "9",
+ "version": "10",
  "files": [
   {
    "name": "elegant.dff",
@@ -798,6 +798,18 @@
    "path": "files/merit.txd",
    "size": 5189440,
    "sha256": "c15b1ae0ba681b8637ae8228b10ea88045d9d76f3235563dcb8300ba0162f0f5"
+  },
+  {
+   "name": "glendale.dff",
+   "path": "files/glendale.dff",
+   "size": 991232,
+   "sha256": "7d745561b96a2bb6a7f2c59a0e0ad4610eeb18deee106a8aef66cec0acb35971"
+  },
+  {
+   "name": "glendale.txd",
+   "path": "files/glendale.txd",
+   "size": 816516,
+   "sha256": "f94b04b8f757d5f4174f3e8c087d817c45724154bdfdc9960f3f8d23c05006cf"
   }
  ]
 }

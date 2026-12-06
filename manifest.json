@@ -1,11 +1,11 @@
 {
- "version": "8",
+ "version": "9",
  "files": [
   {
    "name": "elegant.dff",
    "path": "files/elegant.dff",
-   "size": 3559858,
-   "sha256": "5f529ba693c7d585035f5e132fd269bea7ac808fd391ce11d1b891f79b3e485b"
+   "size": 3559866,
+   "sha256": "c885f04acc6884335900ed73c222b5d2c198e811e6998c683d3d8c7bf331c7dd"
   },
   {
    "name": "elegant.txd",
@@ -34,8 +34,8 @@
   {
    "name": "ambulan.dff",
    "path": "files/ambulan.dff",
-   "size": 5740544,
-   "sha256": "be71349f0177d1a72545427ad342ff27a8dac3382de80bd05bce681a5a2c4c84"
+   "size": 5740550,
+   "sha256": "1fb1e8b5336e0f6162e7776cd1b4fd81cdddd987fa2eaa5977af7210298372e0"
   },
   {
    "name": "ambulan.txd",
@@ -46,8 +46,8 @@
   {
    "name": "previon.dff",
    "path": "files/previon.dff",
-   "size": 11978264,
-   "sha256": "7b1505c00dc20a5b7841a24a58fc41505c3bb19cd5db79b05e18c5ce4e064e0a"
+   "size": 11978284,
+   "sha256": "65938943429ab84aa420ab1f16e7eb20b69f5ca3c310b349f3cfdb7307992cf3"
   },
   {
    "name": "previon.txd",
@@ -70,8 +70,8 @@
   {
    "name": "peren.dff",
    "path": "files/peren.dff",
-   "size": 17315840,
-   "sha256": "dd60cf408f3509f51b25d57a3509ed1185313b3eb08a4a9edd34d21787a60567"
+   "size": 17315864,
+   "sha256": "4ec4e234af99136bbe7079faa6bebcf3cb31a8abf4ad182dc40358c879abdb2f"
   },
   {
    "name": "peren.txd",
@@ -208,8 +208,8 @@
   {
    "name": "premier.dff",
    "path": "files/premier.dff",
-   "size": 11331584,
-   "sha256": "6303bc556e33ff18adc836c9543d44e5f5a26a76138c8272d4ec43a124cc7467"
+   "size": 11331596,
+   "sha256": "c2b93824c64df3f4af8ca05aa212779b050fbb4545ef473e697d7b8f73a2e8cc"
   },
   {
    "name": "premier.txd",
@@ -220,8 +220,8 @@
   {
    "name": "buffalo.dff",
    "path": "files/buffalo.dff",
-   "size": 7367936,
-   "sha256": "aeb643156029ffe53b8a596599128dea8b1efcd3970f49c491ec6d026a28578d"
+   "size": 7367948,
+   "sha256": "bc932a4945da8db12b2c5fa428bf847a03d0cf0edcb7a0369ee221585694f01c"
   },
   {
    "name": "buffalo.txd",
@@ -232,8 +232,8 @@
   {
    "name": "moonbeam.dff",
    "path": "files/moonbeam.dff",
-   "size": 8536064,
-   "sha256": "dc0612bb89e5ff900aa6fe641908e13100c4e492636cf8da8f6640236929f7a9"
+   "size": 8536076,
+   "sha256": "d398c51017ce6e56b40252184ef95fc3a4d6613de8625a67d24b1d51e841f2a8"
   },
   {
    "name": "moonbeam.txd",
@@ -244,8 +244,8 @@
   {
    "name": "mesa.dff",
    "path": "files/mesa.dff",
-   "size": 14518272,
-   "sha256": "e0a18caa46b8ace193c9cbfc0d84272386e059b6382df927bd677d480ee55745"
+   "size": 14518284,
+   "sha256": "d488acbda03012e6b2e4e149aff56b646b81b65ca4342cf7cd5bc51ae358a296"
   },
   {
    "name": "mesa.txd",
@@ -292,8 +292,8 @@
   {
    "name": "euros.dff",
    "path": "files/euros.dff",
-   "size": 5480448,
-   "sha256": "cea68986765ef9050caa0fc078f315cea3072d7441acc8ab03ffe11b6a94a66e"
+   "size": 5480460,
+   "sha256": "4f645c8076dc756e3782cfd0e4f1e7dc3bf13b813f0b853c0c2fffaa250ff728"
   },
   {
    "name": "euros.txd",
@@ -304,8 +304,8 @@
   {
    "name": "solair.dff",
    "path": "files/solair.dff",
-   "size": 8693760,
-   "sha256": "2e6d8ce6ab035d38a59464447e1b9d99746767ee93c4a5cffb7f597c6d8bfc22"
+   "size": 8693772,
+   "sha256": "dfc436bb7856ec7a9d323319afe6c844cd3587ad4cf97af454d1712f5e21b52a"
   },
   {
    "name": "solair.txd",
@@ -352,8 +352,8 @@
   {
    "name": "banshee.dff",
    "path": "files/banshee.dff",
-   "size": 6758400,
-   "sha256": "0b31808a514d24ccb74e62a65868e3a3dbc841dd2c24b9fd9790bfe296797a64"
+   "size": 6758406,
+   "sha256": "479d042c9e4d8a285e137f36fdeaa17b222972ea24bf3dfe7e6c135117354933"
   },
   {
    "name": "banshee.txd",
@@ -400,8 +400,8 @@
   {
    "name": "admiral.dff",
    "path": "files/admiral.dff",
-   "size": 4986880,
-   "sha256": "3e5eccda4794bfa0c6d71f7a8ffc63d411d24ac38ea309fd094a6458a56fb598"
+   "size": 4986886,
+   "sha256": "7b9e18e6608dbb79a856eb6edb4379bf154d40d37dc29ba35274f02398f31323"
   },
   {
    "name": "admiral.txd",
@@ -448,8 +448,8 @@
   {
    "name": "supergt.dff",
    "path": "files/supergt.dff",
-   "size": 26440611,
-   "sha256": "c2380bc0165229a1d0b69f0d454504c49180babc454845b0def193bdfed9a10f"
+   "size": 26440615,
+   "sha256": "6ad57288e0ade2e9181c82137eab7eeb41d4119eed39525088f1f6af0f131129"
   },
   {
    "name": "supergt.txd",
@@ -634,8 +634,8 @@
   {
    "name": "infernus.dff",
    "path": "files/infernus.dff",
-   "size": 10502144,
-   "sha256": "10426fe8d0ed89676669b83770d7d0f3252d1a273ed703dc1be1e3fa066143f8"
+   "size": 10502150,
+   "sha256": "26f33f82234ebd5453a48e662bc9f5899c8b5c0a02c8f42545e9a8294f26ac59"
   },
   {
    "name": "infernus.txd",
@@ -646,8 +646,8 @@
   {
    "name": "bravura.dff",
    "path": "files/bravura.dff",
-   "size": 7919623,
-   "sha256": "a339c6486c00acd974e7984bd1e94ac87c7706fc3f4901a225642e93d2952ca0"
+   "size": 7919626,
+   "sha256": "688420e3e7db3c5d30296583796f86d0a766127e556cddb96be002a0e377874e"
   },
   {
    "name": "bravura.txd",
@@ -754,8 +754,8 @@
   {
    "name": "copcarsf.dff",
    "path": "files/copcarsf.dff",
-   "size": 11642880,
-   "sha256": "101e3c1904914defe8535fd1be90bacf38b885c14e678a589707c03f7c2af3b4"
+   "size": 11642892,
+   "sha256": "c69a6f6781f430a3ca960d92525cc68c6f46f1790a41995d8a6a67cec0714f12"
   },
   {
    "name": "copcarsf.txd",
@@ -779,7 +779,7 @@
    "name": "washing.dff",
    "path": "files/washing.dff",
    "size": 9814016,
-   "sha256": "9f79a0ec9db838fce135ca22f58471ef16d8ed75f8612ded9586179b21a7080c"
+   "sha256": "d7b1af8aab274c65938113959bdd8f62c5cf297e82c06975068eb81bfd4dedd0"
   },
   {
    "name": "washing.txd",
@@ -790,8 +790,8 @@
   {
    "name": "merit.dff",
    "path": "files/merit.dff",
-   "size": 11456512,
-   "sha256": "3075a94655cd2e18cd605774322b0ffdde1fbd7cae4d7e7f3ff33c94dd635a50"
+   "size": 11456524,
+   "sha256": "6a68dea3af5aca99f1cd370f6b6c61fb69a6211af994a57d8bc793fdd3676c78"
   },
   {
    "name": "merit.txd",

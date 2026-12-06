@@ -1,5 +1,5 @@
 {
- "version": "6",
+ "version": "7",
  "files": [
   {
    "name": "elegant.dff",
@@ -401,7 +401,7 @@
    "name": "admiral.dff",
    "path": "files/admiral.dff",
    "size": 4986880,
-   "sha256": "bbe9f125ae7bf26b1f011378afaf50f0f54fe1231a32e8721a1016ff9560dedc"
+   "sha256": "3e5eccda4794bfa0c6d71f7a8ffc63d411d24ac38ea309fd094a6458a56fb598"
   },
   {
    "name": "admiral.txd",

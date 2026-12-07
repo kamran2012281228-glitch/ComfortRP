@@ -1,5 +1,5 @@
 {
- "version": "10",
+ "version": "11",
  "files": [
   {
    "name": "elegant.dff",
@@ -810,6 +810,30 @@
    "path": "files/glendale.txd",
    "size": 816516,
    "sha256": "f94b04b8f757d5f4174f3e8c087d817c45724154bdfdc9960f3f8d23c05006cf"
+  },
+  {
+   "name": "desert_eagle.dff",
+   "path": "files/desert_eagle.dff",
+   "size": 449972,
+   "sha256": "7122f4135ae1596dca4388b36c4fcb15628911de66c2d74b33c61a49148aa137"
+  },
+  {
+   "name": "desert_eagle.txd",
+   "path": "files/desert_eagle.txd",
+   "size": 2819196,
+   "sha256": "228277d1bda1b33f4c2fceda08657463fe0d8b8ce3419e79def58ce2f78f137f"
+  },
+  {
+   "name": "sabre.dff",
+   "path": "files/sabre.dff",
+   "size": 3196928,
+   "sha256": "6f810e8149713104ac37b6222f25be9e52dbcfe932dbe60a5a08db00c68f3dbf"
+  },
+  {
+   "name": "sabre.txd",
+   "path": "files/sabre.txd",
+   "size": 2697216,
+   "sha256": "1fe04e3894c1afc26abcc37d682d3e22a5dfeda402c58e4608dfe69d746d729c"
   }
  ]
 }
